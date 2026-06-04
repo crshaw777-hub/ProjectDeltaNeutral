@@ -1,0 +1,16 @@
+# NADO Protocol SDK — requires an isolated virtualenv (venv_nado)
+# due to pydantic v1 dependency conflict with the main environment.
+nado-protocol>=0.3.5
+
+# Async networking
+aiohttp>=3.9.0
+websockets>=12.0
+
+# Message broker
+redis>=5.0.0
+
+# Ethereum signing (EIP-712)
+eth-account>=0.8.0
+
+# Config
+python-dotenv>=1.0.0
